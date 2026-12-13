@@ -20,17 +20,17 @@
         "fileHash": "sha256-b6b646acb334c461c12d3fa8032267a68e1a292982f0002641cdfb8568fb897b"
     },
     {
-        "url": "https://raw.githubusercontent.com/gitlihub0/xyze/builds/Anizium.cs3",
+        "url": "https://raw.githubusercontent.com/gitlihub0/ezyx/builds/Anizium.cs3",
         "status": 1,
-        "version": 5,
+        "version": 6,
         "name": "Anizium",
         "internalName": "Anizium",
         "authors": [
             "qwer"
         ],
         "description": "4K Anime.",
-        "fileSize": 60090,
-        "repositoryUrl": "https://github.com/gitlihub0/xyze",
+        "fileSize": 63136,
+        "repositoryUrl": "https://github.com/gitlihub0/ezyx",
         "language": "tr",
         "tvTypes": [
             "Anime",
@@ -39,7 +39,7 @@
         ],
         "iconUrl": "https://anizium.com/assets/images/favicon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-feca3e87a58e2461ce7cd68be665788857a5b7306aba5b722f9759a341d082d2"
+        "fileHash": "sha256-f2af5f64a7a5a8342731e42de8e336cb359c5ef9633ac6f9975333cf4d934224"
     },
     {
         "url": "https://raw.githubusercontent.com/gitlihub0/xyze/builds/You.cs3",
